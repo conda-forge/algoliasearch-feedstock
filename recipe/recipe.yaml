@@ -1,5 +1,5 @@
 context:
-  version: "4.54.0"
+  version: "4.55.0"
 
 package:
   name: algoliasearch
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/algoliasearch/algoliasearch-${{ version }}.tar.gz
-  sha256: c9d060bb96e2d05d75288ab8831c5c5207d20e67e50e8e5ea001dca987fbc088
+  sha256: 47524e931cb6af6570ada26887af9f3fe204b304853ef23d5655ddb0ec747dda
 
 build:
   noarch: python
